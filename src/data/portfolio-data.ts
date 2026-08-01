@@ -82,7 +82,7 @@ export const PERSONAL_INFO = {
     "Creative Thinker"
   ],
   socials: {
-    github: "https://github.com/YazhiniPrithika",
+    github: "https://github.com/Yazhiniprithika08",
     linkedin: "https://linkedin.com/in/yazhini-prithika",
     leetcode: "https://leetcode.com/YazhiniPrithika",
     hackerrank: "https://hackerrank.com/YazhiniPrithika"

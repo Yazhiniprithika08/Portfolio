@@ -32,13 +32,13 @@ export default function GithubDashboardSection() {
   useEffect(() => {
     async function fetchGithubData() {
       try {
-        const userRes = await fetch("https://api.github.com/users/YazhiniPrithika");
+        const userRes = await fetch("https://api.github.com/users/Yazhiniprithika08");
         if (userRes.ok) {
           const uData = await userRes.json();
           setUserData(uData);
         }
 
-        const reposRes = await fetch("https://api.github.com/users/YazhiniPrithika/repos?sort=updated&per_page=6");
+        const reposRes = await fetch("https://api.github.com/users/Yazhiniprithika08/repos?sort=updated&per_page=6");
         if (reposRes.ok) {
           const rData = await reposRes.json();
           setRepos(rData);

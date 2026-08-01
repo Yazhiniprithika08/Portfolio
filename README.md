@@ -1,12 +1,12 @@
 <div align="center">
 
   <!-- Visitor Counter -->
-  <img src="https://komarev.com/ghpvc/?username=YazhiniPrithika&color=00e5ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Yazhini Prithika Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Yazhiniprithika08&color=00e5ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Yazhini Prithika Profile Views" />
 
   <br /><br />
 
   <!-- Animated Typing SVG Banner -->
-  <a href="https://github.com/YazhiniPrithika">
+  <a href="https://github.com/Yazhiniprithika08">
     <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=34&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=70&lines=Hi+%F0%9F%90%8B%2C+I'm+Yazhini+Prithika+K;Software+Developer+%7C+Java+Full+Stack;AI+%26+Machine+Learning+Enthusiast;B.Tech+CSBS+Student+(CGPA%3A+8.15%2F10)" alt="Typing Banner" />
   </a>
 
@@ -19,7 +19,7 @@
     <a href="https://linkedin.com/in/yazhini-prithika">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge" />
     </a>
-    <a href="https://github.com/YazhiniPrithika">
+    <a href="https://github.com/Yazhiniprithika08">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge" />
     </a>
     <a href="mailto:yazhiniprithika.k@gmail.com">
@@ -170,15 +170,15 @@ identity:
   <table border="0">
     <tr>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=YazhiniPrithika&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Yazhini's GitHub Stats" width="410" />
+        <img src="https://github-readme-stats.vercel.app/api?username=Yazhiniprithika08&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Yazhini's GitHub Stats" width="410" />
       </td>
       <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YazhiniPrithika&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="410" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yazhiniprithika08&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="410" />
       </td>
     </tr>
     <tr>
       <td colspan="2" align="center">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=YazhiniPrithika&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" width="820" />
+        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yazhiniprithika08&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" width="820" />
       </td>
     </tr>
   </table>
