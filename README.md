@@ -6,7 +6,7 @@
   <br /><br />
 
   <!-- Animated Typing SVG Banner -->
-  <a href="https://github.com/Yazhiniprithika08">
+  <a href="https://portfolio-yazhini08.vercel.app">
     <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=700&size=34&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=800&height=70&lines=Hi+%F0%9F%90%8B%2C+I'm+Yazhini+Prithika+K;Software+Developer+%7C+Java+Full+Stack;AI+%26+Machine+Learning+Enthusiast;B.Tech+CSBS+Student+(CGPA%3A+8.15%2F10)" alt="Typing Banner" />
   </a>
 
@@ -25,7 +25,7 @@
     <a href="mailto:yazhiniprithika.k@gmail.com">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Badge" />
     </a>
-    <a href="https://github.com/Yazhiniprithika08/Portfolio">
+    <a href="https://portfolio-yazhini08.vercel.app">
       <img src="https://img.shields.io/badge/Live_Portfolio-6C63FF?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio Badge" />
     </a>
   </p>
@@ -223,7 +223,7 @@ identity:
   <a href="mailto:yazhiniprithika.k@gmail.com">
     <img src="https://img.shields.io/badge/Email-yazhiniprithika.k@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/Yazhiniprithika08/Portfolio">
+  <a href="https://portfolio-yazhini08.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit_Website-6C63FF?style=for-the-badge&logo=firefox&logoColor=white" />
   </a>
 
